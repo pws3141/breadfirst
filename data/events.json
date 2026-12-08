@@ -1,62 +1,6 @@
 {
-  "updated_at": "2026-12-07T16:19:44+01:00",
+  "updated_at": "2026-12-08T16:30:12+01:00",
   "events": [
-    {
-      "id": "neuezukunft:7e73f59a-e8aa-4fd2-bfb7-6c30e59cf8f5",
-      "venue": "Neue Zukunft",
-      "title": "Lion's Skull",
-      "date": "2026-12-07",
-      "url": "https://neue-zukunft.org/konzerte.html",
-      "subtitle": "+ Void + The Liminal",
-      "doors": "19:00",
-      "start": null,
-      "status": "scheduled",
-      "status_note": null,
-      "first_seen": "2026-11-06",
-      "last_seen": "2026-12-07"
-    },
-    {
-      "id": "hole:2026-12-07-xwave",
-      "venue": "Hole44",
-      "title": "XWAVE",
-      "date": "2026-12-07",
-      "url": "https://hole-berlin.de/event/2026-12-07-xwave/",
-      "subtitle": null,
-      "doors": null,
-      "start": "20:00",
-      "status": "scheduled",
-      "status_note": null,
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-12-07"
-    },
-    {
-      "id": "lido:2026-12-07-maustetyt-t",
-      "venue": "Lido",
-      "title": "MAUSTETYTÖT",
-      "date": "2026-12-07",
-      "url": "https://www.lido-berlin.de/events/2026-12-07-maustetyt-t",
-      "subtitle": "„Itken jos mua huvittaa Tour 2026\"",
-      "doors": "19:00",
-      "start": "20:00",
-      "status": "scheduled",
-      "status_note": null,
-      "first_seen": "2026-11-06",
-      "last_seen": "2026-12-07"
-    },
-    {
-      "id": "privatclub:21633",
-      "venue": "Privatclub",
-      "title": "Hans Williams",
-      "date": "2026-12-07",
-      "url": "https://privatclub-berlin.de/event/hans-williams/",
-      "subtitle": null,
-      "doors": "19:00",
-      "start": "20:00",
-      "status": "scheduled",
-      "status_note": null,
-      "first_seen": "2026-11-06",
-      "last_seen": "2026-12-07"
-    },
     {
       "id": "lark:7476",
       "venue": "Lark",
@@ -83,7 +27,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "neuezukunft:e33e79d7-e9cb-4dff-8aaa-95a7cf86fd22",
@@ -97,7 +41,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "donau115:-P--l2LNQLQUoek1GJFN",
@@ -111,7 +55,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "kantine:82788",
@@ -125,7 +69,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "lido:2026-12-08-delinquent-habits",
@@ -139,7 +83,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "prachtwerk:3156238357915836",
@@ -153,7 +97,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "lark:7713",
@@ -167,7 +111,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "neuezukunft:c0f37998-1802-4a0a-9cd9-be23c2538d84",
@@ -181,7 +125,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "donau115:-P3ylQzEXIQ4TXgXhTTE",
@@ -195,7 +139,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "donau115:-P3oPbnZpOir5QY2FmMV",
@@ -209,7 +153,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "kantine:82760",
@@ -217,13 +161,13 @@
       "title": "rémi.fr",
       "date": "2026-12-09",
       "url": "https://www.berghain.berlin/de/event/82760/",
-      "subtitle": null,
+      "subtitle": "Goldy333, Play Us, Tusker Tom",
       "doors": "19:00",
       "start": "19:30",
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "gretchen:3621",
@@ -237,7 +181,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "hole:2026-12-09-haaland936",
@@ -251,7 +195,7 @@
       "status": "cancelled",
       "status_note": null,
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "lido:2026-12-09-georgia-cavallo",
@@ -265,7 +209,7 @@
       "status": "sold_out",
       "status_note": null,
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "lido:2026-12-09-oathbreaker",
@@ -279,7 +223,7 @@
       "status": "moved",
       "status_note": "HOCHVERLEGT INS KESSELHAUS",
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "privatclub:21543",
@@ -293,7 +237,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "neuezukunft:7c65e13b-2c52-4fc9-9a8e-048042f61a56:2026-12-09",
@@ -307,7 +251,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "sowieso:2026-12-09-melissa-weikart-claire-dickson",
@@ -321,7 +265,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "privatclub:21702",
@@ -335,7 +279,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "insel:2026-12-10-fliegende-haie",
@@ -349,7 +293,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "neuezukunft:e41ebcde-8b60-4bba-9b13-8ddf680505bd",
@@ -363,7 +307,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "neuezukunft:3b530f60-6e6e-4a30-a141-bf10ac099153",
@@ -377,7 +321,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "donau115:-P--mDT-_27dY5QTcQ7Z",
@@ -391,7 +335,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "insel:2026-12-10-fliegende-haie-de",
@@ -419,7 +363,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "monarch:2026-12-11-kein-gew-hnlicher-sturm",
@@ -433,7 +377,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "hole:2026-12-11-mandelkokainschnaps",
@@ -447,7 +391,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "lark:7319",
@@ -461,7 +405,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "neuezukunft:17320d77-6579-4a8a-8124-62b1e109406f",
@@ -475,7 +419,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "donau115:-P2vjfgFkIiPXGz0ehbL",
@@ -489,7 +433,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "lido:2026-12-11-remote-bondage",
@@ -503,7 +447,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "neuezukunft:674fbd1b-e664-4e5b-b14b-267afa37908c",
@@ -517,7 +461,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "privatclub:20863",
@@ -531,7 +475,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "sowieso:2026-12-11-philip-zoubek-trio",
@@ -545,7 +489,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "insel:2026-12-12-rock-for-cure-2026-open-air-weihnachtssingen",
@@ -559,7 +503,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "monarch:2026-12-12-twenty-four-eyes",
@@ -573,7 +517,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "lark:7496",
@@ -587,7 +531,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "neuezukunft:25d2e187-d119-4fc3-aab8-0da836fc43f9",
@@ -601,7 +545,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "neuezukunft:75bc31fd-6801-444a-82b8-a86e86b4bc02",
@@ -615,7 +559,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "donau115:-P3oS2VR5u0X0dJjdJyr",
@@ -629,7 +573,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "prachtwerk:2568122280362180",
@@ -643,7 +587,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "hole:2026-12-12-haller",
@@ -657,7 +601,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "lido:2026-12-12-rauhbein",
@@ -671,7 +615,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "privatclub:20823",
@@ -685,7 +629,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "sowieso:2026-12-12-takase-mahall",
@@ -699,7 +643,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "insel:2026-12-13-d-se-family-friends-all-ages-0-99",
@@ -713,7 +657,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "lark:7830",
@@ -727,7 +671,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "privatclub:21332",
@@ -741,7 +685,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "hole:2026-12-13-newbeat",
@@ -755,7 +699,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "lido:2026-12-13-megaloh---umse---lakmann",
@@ -769,7 +713,21 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
+    },
+    {
+      "id": "donau115:-P85i9ufYRTAfFHJqCxx",
+      "venue": "Donau115",
+      "title": "Domingo Fantástico with El Onironauta, Mal Sense and Caribbean Vandals",
+      "date": "2026-12-13",
+      "url": "https://donau115.de/",
+      "subtitle": null,
+      "doors": "19:30",
+      "start": "20:30",
+      "status": "scheduled",
+      "status_note": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
     },
     {
       "id": "gretchen:3503",
@@ -783,7 +741,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "hole:2026-12-14-mental-cruelty",
@@ -797,7 +755,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "neuezukunft:3ec08d30-cb5d-41d0-b16c-ff441c6fe6f0",
@@ -811,7 +769,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "lido:2026-12-14-fejk-",
@@ -825,7 +783,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "insel:2026-12-15-defiance",
@@ -839,7 +797,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "donau115:-P--l5OAkfslMLWwYycP",
@@ -853,7 +811,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "kantine:82617",
@@ -867,7 +825,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "gretchen:3573",
@@ -881,7 +839,7 @@
       "status": "cancelled",
       "status_note": null,
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "lido:2026-12-16-ankor---self-deception",
@@ -895,7 +853,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "neuezukunft:f54e1478-8133-4389-8cf0-0522d331fb9b",
@@ -909,7 +867,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "donau115:-P56FS6TdNpi6bhOJb_d",
@@ -923,7 +881,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "kantine:82198",
@@ -937,7 +895,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "neuezukunft:f733b55d-1ca4-4fde-8e7c-10feddf336a5:2026-12-16",
@@ -951,7 +909,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "neuezukunft:6d845239-eefd-4569-88ae-9ac4fd34a452",
@@ -965,7 +923,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "donau115:-P--mHEgZD14r4AZ-hVU",
@@ -979,7 +937,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "gretchen:3544",
@@ -993,7 +951,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "kantine:82409",
@@ -1007,7 +965,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "sowieso:2026-12-17-finn-loxbo-ryan-packard",
@@ -1021,7 +979,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "neuezukunft:40250034-38be-40b7-8f86-91c8ccf4d808",
@@ -1035,7 +993,7 @@
       "status": "sold_out",
       "status_note": null,
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "neuezukunft:9df8356d-4e83-4002-8172-d8b90e91b948",
@@ -1049,7 +1007,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "donau115:-P4rT0vHOw9XI5HCn-Vl",
@@ -1063,7 +1021,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "lido:2026-12-18-eek-a-mouse",
@@ -1077,7 +1035,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "prachtwerk:1735196301507878",
@@ -1091,7 +1049,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "sowieso:2026-12-18-alexandra-c-rdenas-lucio-capece",
@@ -1099,13 +1057,13 @@
       "title": "Alexandra Cárdenas | Lucio Capece",
       "date": "2026-12-18",
       "url": "https://www.sowiesoberlin.com/",
-      "subtitle": "TOMA CHOCOLATE! #28 Alexandra Cárdenas | Lucio Capece",
+      "subtitle": "TOMA CHOCOLATE! #27 Alexandra Cárdenas | Lucio Capece",
       "doors": "20:00",
       "start": "20:30",
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "sowieso:2026-12-18-toma-chocolate-28",
@@ -1133,7 +1091,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "neuezukunft:af2e978a-c588-43df-8b4b-082a8a5c8a24",
@@ -1147,7 +1105,7 @@
       "status": "sold_out",
       "status_note": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "neuezukunft:e8164e1b-74c5-42b0-b393-1a61a95ed401",
@@ -1161,7 +1119,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "donau115:-OuXC9U2kzl3aBHNiF0I",
@@ -1175,7 +1133,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "hole:2026-12-19-veysel",
@@ -1189,7 +1147,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "lido:2026-12-19-die-toten--rzte---bernward-b-ker-bande-",
@@ -1203,7 +1161,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "prachtwerk:1760509645232071",
@@ -1217,7 +1175,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "privatclub:21711",
@@ -1231,7 +1189,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "sowieso:2026-12-19-takase-erdmann-kruse-ohlmeier-wankel",
@@ -1242,10 +1200,24 @@
       "subtitle": "Aki Takase (piano), Daniel Erdmann (tenor and soprano sax), Yuma Kruse (cello), Mia Ohlmeier (drums) & Marius Wankel (drums) Happy Holidays! We’ll be back on January 7.",
       "doors": "20:00",
       "start": "20:30",
-      "status": "scheduled",
-      "status_note": null,
+      "status": "cancelled",
+      "status_note": "No longer listed",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-07"
+    },
+    {
+      "id": "sowieso:2026-12-19-takase-erdmann-kruse-ohlmeier-wankel-astrup-henkelhausen-wankel-s-ez-delius-henkelhausen-wankel-acoustic-ambient-ensemble",
+      "venue": "Sowieso",
+      "title": "Takase–Erdmann–Kruse–Ohlmeier–Wankel & Astrup–Henkelhausen–Wankel & Sáez–Delius–Henkelhausen–Wankel & Acoustic Ambient Ensemble",
+      "date": "2026-12-19",
+      "url": "https://www.sowiesoberlin.com/",
+      "subtitle": "Aki Takase (piano), Daniel Erdmann (tenor and soprano sax), Yuma Kruse (cello), Mia Ohlmeier (drums) & Marius Wankel (drums) [holiday break] Thu Jan 7 Astrup–Henkelhausen–Wankel Jakob Astrup (guitar), Felix Henkelhausen (double bass) & Marius Wankel (drums) Fri Jan 8 Sáez–Delius–Henkelhausen–Wankel Sandro Sáez (piano), Tobias Delius (tenor sax), Felix Henkelhausen (double bass) & Marius Wankel (drums) Sat Jan 9 Acoustic Ambient Ensemble Pascal Klewer (trumpet), Felix Hauptmann (piano), Anna Größbrink (bass), Maria Cozzani (violin) & Elisabeth Coudoux (cello)",
+      "doors": "20:00",
+      "start": "20:30",
+      "status": "scheduled",
+      "status_note": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
     },
     {
       "id": "donau115:-OxBtjYfdNMy4haMM5xV",
@@ -1259,7 +1231,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "lido:2026-12-22-mola",
@@ -1273,7 +1245,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "neuezukunft:7171add9-ea50-48c4-bf35-1219b5ac0ba0:2026-12-23",
@@ -1287,7 +1259,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "lido:2026-12-26-she-past-away",
@@ -1301,7 +1273,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "privatclub:20312",
@@ -1315,7 +1287,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "hole:2026-12-29-extrabreit",
@@ -1329,7 +1301,21 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
+    },
+    {
+      "id": "neuezukunft:356b4b31-7994-4c80-83ec-7e56e9a6ba85",
+      "venue": "Neue Zukunft",
+      "title": "Afsky",
+      "date": "2027-01-06",
+      "url": "https://www.greyzone-tickets.de/produkte/1418",
+      "subtitle": null,
+      "doors": "19:00",
+      "start": null,
+      "status": "scheduled",
+      "status_note": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
     },
     {
       "id": "donau115:-P4-C1EONXu7nXwnIIms",
@@ -1343,7 +1329,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "neuezukunft:161c9267-49e6-43a1-9bf9-8bb6805d10ca:2027-01-06",
@@ -1357,7 +1343,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     }
   ]
 }
