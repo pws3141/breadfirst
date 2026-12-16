@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T01:23:32+01:00",
+  "updated_at": "2026-12-16T16:23:42+01:00",
   "events": [
     {
       "id": "lido:2026-12-16-ankor---self-deception",
@@ -41,7 +41,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "kantine:82198",
@@ -97,7 +97,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "gretchen:3544",
@@ -181,7 +181,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "lido:2026-12-18-eek-a-mouse",
@@ -251,7 +251,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "neuezukunft:af2e978a-c588-43df-8b4b-082a8a5c8a24",
@@ -293,7 +293,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "hole:2026-12-19-veysel",
@@ -388,10 +388,24 @@
       "subtitle": null,
       "doors": "19:30",
       "start": null,
-      "status": "scheduled",
+      "status": "cancelled",
       "status_note": null,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
+    },
+    {
+      "id": "donau115:-P8rbY0u1Xp0Gakia8iQ",
+      "venue": "Donau115",
+      "title": "TWO-SONG CHRISTMAS",
+      "date": "2026-12-22",
+      "url": "https://donau115.de/",
+      "subtitle": null,
+      "doors": "19:30",
+      "start": "20:00",
+      "status": "scheduled",
+      "status_note": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
     },
     {
       "id": "lido:2026-12-22-mola",
@@ -489,7 +503,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "neuezukunft:161c9267-49e6-43a1-9bf9-8bb6805d10ca:2027-01-06",
@@ -517,7 +531,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "insel:2027-01-09-spacy-nobody-release-show",
@@ -559,7 +573,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "privatclub:21767",
@@ -576,20 +590,6 @@
       "last_seen": "2026-12-16"
     },
     {
-      "id": "prachtwerk:1445615543907866",
-      "venue": "Prachtwerk",
-      "title": "Mixtura- Salsa Live Concert",
-      "date": "2027-01-10",
-      "url": "https://www.facebook.com/events/1445615543907866",
-      "subtitle": null,
-      "doors": "07:30",
-      "start": null,
-      "status": "scheduled",
-      "status_note": null,
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-16"
-    },
-    {
       "id": "neuezukunft:114ecf50-6503-42a3-8d65-93c77cad5f8d",
       "venue": "Neue Zukunft",
       "title": "Lelee",
@@ -598,6 +598,20 @@
       "subtitle": null,
       "doors": "19:00",
       "start": null,
+      "status": "scheduled",
+      "status_note": null,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "id": "prachtwerk:1445615543907866",
+      "venue": "Prachtwerk",
+      "title": "Mixtura- Salsa Live Concert + DJ Christian",
+      "date": "2027-01-10",
+      "url": "https://www.facebook.com/events/1445615543907866",
+      "subtitle": null,
+      "doors": null,
+      "start": "20:00",
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-10",
@@ -629,7 +643,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "neuezukunft:7c65e13b-2c52-4fc9-9a8e-048042f61a56:2027-01-13",
@@ -709,6 +723,20 @@
       "url": "https://neue-zukunft.org/konzerte.html",
       "subtitle": "+ Blowjobs Are Real Jobs + Kostenfalle + Schwund",
       "doors": "19:00",
+      "start": null,
+      "status": "scheduled",
+      "status_note": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "id": "donau115:-P8-jMCX8MW6V_Q2LRNo",
+      "venue": "Donau115",
+      "title": "Fuasi's Organ Ensemble",
+      "date": "2027-01-15",
+      "url": "https://donau115.de/",
+      "subtitle": null,
+      "doors": "19:30",
       "start": null,
       "status": "scheduled",
       "status_note": null,
