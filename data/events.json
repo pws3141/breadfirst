@@ -1,20 +1,6 @@
 {
-  "updated_at": "2026-12-20T11:08:21+01:00",
+  "updated_at": "2026-12-21T12:49:26+01:00",
   "events": [
-    {
-      "id": "donau115:-OxBtjYfdNMy4haMM5xV",
-      "venue": "Donau115",
-      "title": "Laura Veirs (Solo)",
-      "date": "2026-12-20",
-      "url": "https://donau115.de/",
-      "subtitle": null,
-      "doors": "19:30",
-      "start": null,
-      "status": "cancelled",
-      "status_note": null,
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-12-20"
-    },
     {
       "id": "donau115:-P8rbY0u1Xp0Gakia8iQ",
       "venue": "Donau115",
@@ -27,7 +13,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "lido:2026-12-22-mola",
@@ -41,7 +27,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "neuezukunft:7171add9-ea50-48c4-bf35-1219b5ac0ba0:2026-12-23",
@@ -55,7 +41,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "lido:2026-12-26-she-past-away",
@@ -69,7 +55,7 @@
       "status": "sold_out",
       "status_note": null,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "privatclub:20312",
@@ -83,7 +69,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "hole:2026-12-29-extrabreit",
@@ -97,7 +83,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "neuezukunft:356b4b31-7994-4c80-83ec-7e56e9a6ba85",
@@ -111,7 +97,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "donau115:-P4-C1EONXu7nXwnIIms",
@@ -125,7 +111,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "neuezukunft:161c9267-49e6-43a1-9bf9-8bb6805d10ca:2027-01-06",
@@ -139,7 +125,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "donau115:-P8KTONSH22nUKlXabpC",
@@ -153,7 +139,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "insel:2027-01-09-spacy-nobody-release-show",
@@ -167,7 +153,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "neuezukunft:bf5c8c1c-9987-4299-be66-17e380ebd277",
@@ -181,7 +167,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "donau115:-P7MWniRLyU2bxcxaoDL",
@@ -195,7 +181,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "privatclub:21767",
@@ -209,7 +195,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "neuezukunft:114ecf50-6503-42a3-8d65-93c77cad5f8d",
@@ -223,7 +209,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "prachtwerk:1445615543907866",
@@ -237,7 +223,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "prachtwerk:2261402987759034",
@@ -251,7 +237,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "donau115:-P80AK-HzXigQt5QZqRj",
@@ -265,7 +251,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "neuezukunft:7c65e13b-2c52-4fc9-9a8e-048042f61a56:2027-01-13",
@@ -279,7 +265,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "insel:2027-01-14-ove",
@@ -293,7 +279,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "kantine:82234",
@@ -307,7 +293,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "privatclub:21968",
@@ -321,7 +307,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "gretchen:3664",
@@ -335,7 +321,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "neuezukunft:c9599f30-5278-4161-bd39-72674c354398",
@@ -349,7 +335,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "donau115:-P8-jMCX8MW6V_Q2LRNo",
@@ -363,7 +349,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "kantine:82782",
@@ -377,7 +363,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "neuezukunft:6b475c25-91a5-40e6-93cf-1195035d5953",
@@ -391,7 +377,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "neuezukunft:c0a47a68-427f-4bcf-8dda-7641d449e0c7",
@@ -405,7 +391,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "donau115:-P90Iyw5QjlMhucKRxRR",
@@ -419,7 +405,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "hole:2027-01-16-kupfergold",
@@ -433,7 +419,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "privatclub:20503",
@@ -447,7 +433,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "donau115:-P8GWlk-kFzRyV0lGF1_",
@@ -461,7 +447,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "insel:2027-01-20-jenny-thiele",
@@ -475,7 +461,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "donau115:-P7RDDOS7seM7pSQMSL7",
@@ -489,7 +475,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "gretchen:3667",
@@ -503,7 +489,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "lido:2027-01-20-j--bernardt",
@@ -517,7 +503,7 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "neuezukunft:f733b55d-1ca4-4fde-8e7c-10feddf336a5:2027-01-20",
@@ -531,7 +517,21 @@
       "status": "scheduled",
       "status_note": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
+    },
+    {
+      "id": "kantine:83394",
+      "venue": "Kantine am Berghain",
+      "title": "VASSILINA",
+      "date": "2027-01-21",
+      "url": "https://www.berghain.berlin/de/event/83394/",
+      "subtitle": "ANGEL RIDER, BIPOLIA, MIA MARIA",
+      "doors": "19:00",
+      "start": "20:00",
+      "status": "scheduled",
+      "status_note": null,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
     }
   ]
 }
